@@ -1,8 +1,8 @@
 # The Office One-Liner Open — office-oneliner-01
 
-![bounty](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Hendr1010/office-oneliner-01/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Hendr1010/office-oneliner-01/reward.svg)
+[![make.fun · u-anhtan7d123-the-office-one-liner-open-0f603e8f](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Hendr1010/office-oneliner-01/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Hendr1010/office-oneliner-01/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
 One original office joke, written by `main.ts` to `/output/entry.txt`:
 
